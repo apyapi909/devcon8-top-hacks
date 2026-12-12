@@ -4,6 +4,7 @@
 by burning shares. The value of a share should never go down.
 
 ## GooglePlay/google Wallet
+https://koinly.io/?via=CAECAE2A&utm_source=friend
 
 ```sh
 npm ci
